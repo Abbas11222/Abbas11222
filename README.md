@@ -9,6 +9,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-abbas-flutterdev)
 [![Email](https://img.shields.io/badge/Email-Contact-e53e6a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abbas17299@gmail.com)
 
+![Profile Views](https://komarev.com/ghpvc/?username=Abbas11222&color=5b4cf5&style=for-the-badge&label=PROFILE+VIEWS)
+
 </div>
 
 ---
@@ -81,19 +83,41 @@
 <div align="center">
 
 <a href="https://github.com/Abbas11222">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Abbas11222&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Abbas11222&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
 </a>
 <a href="https://github.com/Abbas11222">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=Abbas11222&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=320" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abbas11222&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=320" />
 </a>
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Abbas11222&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
+![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=Abbas11222&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abbas11222&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=Abbas11222&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/Abbas11222/Abbas11222/output/github-contribution-grid-snake.svg)
+
+</div>
+
+> ℹ️ The snake graph needs a one-time GitHub Actions setup in this repo — see the note below.
 
 ---
 
