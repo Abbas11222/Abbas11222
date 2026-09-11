@@ -93,7 +93,7 @@
 
 ![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=Abbas11222&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abbas11222&theme=tokyo-night&hide_border=true&area=true)
+![GitHub Activity Graph](https://fabianocouto-activity-graph.vercel.app/graph?username=Abbas11222&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
@@ -103,21 +103,9 @@
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Abbas11222&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8)
+![Trophies](https://github-profile-trophy-unserori.vercel.app/?username=Abbas11222&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8)
 
 </div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/Abbas11222/Abbas11222/output/github-contribution-grid-snake.svg)
-
-</div>
-
-> ℹ️ The snake graph needs a one-time GitHub Actions setup in this repo — see the note below.
 
 ---
 
