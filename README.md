@@ -94,7 +94,7 @@
 <div align="center">
 
 <a href="https://github.com/Abbas11222">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Abbas11222&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Abbas11222&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/Abbas11222">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abbas11222&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=320" alt="Top languages" />
